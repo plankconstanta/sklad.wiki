@@ -8,7 +8,13 @@ PSR-3 Logger Interface
 
 PSR-4 Autoloading Standard
 
+PSR-6/16 Cache interface
+
 PSR-7 HTTP message interfaces
+
+PSR-12 Coding Standart
+
+PSR-15. Стандартизирует обработку HTTP-запросов
 
 ### Composer
 - The composer dump-autoload command updates the autoloader files without installing or updating the dependencies.
