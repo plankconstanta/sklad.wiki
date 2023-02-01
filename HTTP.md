@@ -1,5 +1,4 @@
-Class
-Description
+### Class Description
  1xx Informational 
  2xx Success
  3xx Redirection 
@@ -18,7 +17,9 @@ Status code
 405            Method Not Allowed      The HTTP method is not accepted. For example, the TRACE method is refused by most servers
 500            Internal Server Error   General error in the server
 
+### stateless, text-based protocol
+The HTTP protocol is stateless, that’s why additional tools are needed to maintain the session, like cookies or querystring parameters. It is also a text-based protocol, which makes it easier to debug but also less efficient.
 
-
-
+### Idempotency and safety
+There are two important concepts for HTTP methods: idempotency and safety. Safe methods are the ones that do not modify resources (or at least they shoudn’t), such as GET, HEAD and OPTIONS. In the other hand, idempotent methods can be called several times without different outcomes. For example, POST is not idempotent, as it creates a new resource in each call. In the other hand, PUT is idempotent, as it modifies a resource providing the newly-updated representation of the original resource, so calling it multiple times will end up with the same representation as the first call. GET, HEAD, OPTIONS, PUT and DELETE are idempotent methods.
 
